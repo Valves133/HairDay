@@ -7,16 +7,6 @@ export const inputTextVariants = cva(
   flex items-center w-full  bg-transparent outline-none
   text-gray-200 group
   `,
-	{
-		variants: {
-			size: {
-				md: "",
-			},
-		},
-		defaultVariants: {
-			size: "md",
-		},
-	},
 );
 
 export const inputTextIconVariants = cva("", {
@@ -34,29 +24,24 @@ export const inputTextIconVariants = cva("", {
 	},
 });
 
-interface InputTextProps
-	extends VariantProps<typeof inputTextVariants>,
-		Omit<React.ComponentProps<"input">, "size" | "background"> {
+interface InputTextProps extends VariantProps<typeof inputTextVariants> {
+	className?: string;
 	icon: React.ComponentProps<typeof Icon>["svg"];
+	placeholder?: string;
 }
 
 export default function InputText({
 	className,
-	children,
 	icon,
-	size,
+	placeholder,
 	...props
 }: InputTextProps) {
 	return (
 		<label className="has-[:focus]:border-yellow-dark transition-colors p-3 rounded-xl border border-gray-500 flex items-center justify-center gap-2">
-			<Icon svg={icon} className={inputTextIconVariants({ size })} />
+			<Icon svg={icon} className={inputTextIconVariants()} />
 			<input
-				className={cx(
-					inputTextVariants({ size }),
-					icon,
-					textVariants,
-					className,
-				)}
+				className={cx(inputTextVariants(), icon, textVariants, className)}
+				placeholder={placeholder}
 				{...props}
 			/>
 		</label>
