@@ -15,7 +15,7 @@ export const inputTextIconVariants = cva("", {
 			primary: "fill-yellow",
 		},
 		size: {
-			md: "w-4 h-4",
+			md: "w-4 1-4",
 		},
 	},
 	defaultVariants: {
@@ -28,12 +28,14 @@ interface InputTextProps extends VariantProps<typeof inputTextVariants> {
 	className?: string;
 	icon: React.ComponentProps<typeof Icon>["svg"];
 	placeholder?: string;
+	type?: string;
 }
 
 export default function InputText({
 	className,
 	icon,
 	placeholder,
+	type,
 	...props
 }: InputTextProps) {
 	return (
@@ -42,6 +44,7 @@ export default function InputText({
 			<input
 				className={cx(inputTextVariants(), icon, textVariants, className)}
 				placeholder={placeholder}
+				type={type}
 				{...props}
 			/>
 		</label>

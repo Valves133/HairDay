@@ -3,16 +3,16 @@ import React from "react";
 
 export const textVariants = cva(
 	`
-    text-gray-200 font-sans
+    font-sans 
   `,
 	{
 		variants: {
 			variant: {
-				"body-title-lg": "text-[32px] leading-6 font-bold",
+				"body-title-lg": "text-[24px] leading-8 font-bold",
 				"body-title-md": "text-[16px] leading-6 font-bold",
 				"body-title-sm": "text-[14px] leading-5 font-bold",
 				"body-text-md": "text-[16px] leading-6 font-normal",
-				"body-text-sm": "text-[14px] leading-5 font-normal",
+				"body-text-sm": "text-[16px] leading-6 font-normal",
 			},
 		},
 		defaultVariants: {

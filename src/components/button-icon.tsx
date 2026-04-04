@@ -12,7 +12,7 @@ export const buttonVariants = cva(
 				primary: "fill-yellow ",
 			},
 			size: {
-				sm: "w-8 h-8 rounded",
+				sm: "w-4 h-4 rounded",
 			},
 		},
 		defaultVariants: {

@@ -10,7 +10,7 @@ export const timeVariants = cva(
 		variants: {
 			variant: {
 				primary:
-					"bg-gray-600 hover:bg-gray-500 text-gray-200  has-checked:border-yellow  has-checked:text-yellow",
+					"bg-gray-600 hover:bg-gray-500 text-gray-200 border-gray-500 has-checked:border-yellow  has-checked:text-yellow",
 			},
 			disabled: {
 				true: "pointer-events-none opacity-50 bg-transparent text-gray-500 border-gray-600  hover:bg-transparent",
