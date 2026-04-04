@@ -8,10 +8,12 @@ export const buttonVariants = cva(
 	{
 		variants: {
 			variant: {
+				none: "",
 				primary:
 					"bg-yellow border-2 border-transparent rounded-lg hover:border-yellow-light",
 			},
 			size: {
+				none: "",
 				md: "py-4.5 px-34.5 ",
 			},
 			disabled: {
@@ -29,6 +31,7 @@ export const buttonVariants = cva(
 export const buttonTextVariants = cva(``, {
 	variants: {
 		variant: {
+			none: "",
 			primary: "text-gray-900 uppercase",
 		},
 	},
